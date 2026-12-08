@@ -66,6 +66,7 @@
     const noResults = document.getElementById('no-results');
     const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     const isNew = (book) => book.added && (Date.now() - new Date(book.added + 'T00:00:00').getTime()) <= NEW_DAYS * 86400000;
+    const addedTime = (book) => book.added ? new Date(book.added + 'T00:00:00').getTime() : 0;
 
     let activeCategory = 'All';
 
@@ -122,10 +123,11 @@
         c.card.hidden = score === 0;
         if (score) shown++;
       });
-      // With a search term, best title matches first; otherwise keep the catalog order.
+      // With a search term, best title matches first; otherwise newest added date first.
       if (q) scored.filter(s => s.score).sort((a, b) => b.score - a.score || a.i - b.i)
         .forEach(({ c }) => grid.appendChild(c.card));
-      else cards.forEach(c => grid.appendChild(c.card));
+      else cards.slice().sort((a, b) => addedTime(b.book) - addedTime(a.book))
+        .forEach(c => grid.appendChild(c.card));
       pillBox.querySelectorAll('.pill').forEach(p => p.setAttribute('aria-pressed', p.dataset.category === activeCategory));
       countEl.textContent = (q || activeCategory !== 'All') ? `${shown} of ${BOOKS.length} books` : `${BOOKS.length} books`;
       noResults.hidden = shown !== 0;
