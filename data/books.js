@@ -289,4 +289,25 @@ const BOOKS = [
     gumroadUrl: "https://britley.gumroad.com/l/bipkbx",
     cover: "assets/books/kinetic-code.jpg",
   },
+  {
+    title: "The Mainframe 400 Series Bundle",
+    summary: "The complete Mainframe 400 series in one bundle, 401 through 405, five books for less than the price of four individually. This is the Adversarial Depth series, the last series in the whole training project, and it earns that name. 401 opens with recon and protocol fingerprinting across all four platforms, no exploitation, just reading what a system is already telling you. 402 scales that same recon with real automation, macros, a REST endpoint, an MCP server an AI agent can drive directly, and a live demonstration of an AI assistant inventing a job name that doesn't exist, caught cold by the mock's own honest rejection. 403 goes further, real privilege escalation on all four platforms, new ground on z/VM and z/TPF, and two real bugs in the book's own new code left in on purpose as proof that verify-before-trust applies to the author too. 404 chains all four platforms together using nothing but three short strings an earlier book already printed for every reader, showing how a logon chain that only checks whether a value matches, never where it came from, lets one account that touched a single system complete a transaction the chain calls fully verified. 405 closes the entire series from the defender's side, tracing four recurring accounts across every book, ranking what a real defensive posture would have caught, and writing the report a client actually receives. Fifteen books, three series, one training project, closed out here. Every command, every message, every screen across all five books was run against the real, live mock LPAR fleet, more than once, before any of them went to print.",
+    price: "$14.99",
+    category: "Bundles",
+    added: "2026-12-08",
+    formats: ["EPUB"],
+    gumroadUrl: "https://britley.gumroad.com/l/ywfrhp",
+    cover: "assets/books/mainframe-401.jpg",
+  },
+  {
+    title: "The Complete Mainframe Series",
+    summary: "Every mainframe book in the whole training project, in one bundle: the 100 series, the 200 series, the 400 series, plus WebTerm/3270 and TN3270 Uncovered, seventeen books for one price. The 100 series builds the foundation across all four platforms, z/OS, z/VM, z/TPF, and IBM i, on a real mock LPAR fleet with real TN3270E and TN5250 protocol. The 200 series is one incident, told across five books, each handing you a real symptom and the same Triage, Isolate, Remediate loop a real on-call shift runs, until the capstone book correlates three quiet threads that were running the whole time. The 400 series is Adversarial Depth, recon through real privilege escalation, lateral movement, and a defender's full accounting of what the first four books in that series actually added up to. WebTerm/3270 covers the browser-based terminal and security toolkit all three series are built on, and TN3270 Uncovered goes underneath all of it, a byte-by-byte walkthrough of the protocol itself. Every command, every screen, and every system message across all seventeen books was run against the real, live mock fleet, more than once, before any of them went to print.",
+    price: "$35.99",
+    category: "Bundles",
+    added: "2026-12-08",
+    formats: ["EPUB"],
+    gumroadUrl: "https://britley.gumroad.com/l/aeause",
+    cover: "assets/books/complete-mainframe-bundle.jpg",
+  },
 ];
+// @iplxec

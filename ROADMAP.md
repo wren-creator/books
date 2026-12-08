@@ -22,7 +22,7 @@ Direct sales also get buyer emails, which Apple denies entirely. Useful later fo
 ## Decisions locked in
 
 - Standalone page (not just a section on the main consulting site), since the current site would get long as titles grow; lives as `index.html` at the repo root so it's what loads at `books.britleyhoffconsulting.com` directly
-- Launch with individual book listings only, no bundle offer yet, that gets added later once a bundle product exists in Gumroad
+- Launched with individual book listings only; bundle offers were added later once bundle products existed in Gumroad. As of 2026-12-08: a bundle per series (100, 200, 400) plus one all-in bundle covering all three series + WebTerm/3270 + TN3270 Uncovered (seventeen books, $35.99)
 - Cover art is supplied manually (from existing Apple Books listings or new art), no placeholder-image system
 - Future books get added via a simple per-book intake file (`books/<slug>.yaml` + cover image) that gets reviewed and folded into the published page, rather than hand-editing markup for every new title
 - This lives in its own repo (`books`), not inside `wren-creator.github.io`, connected via subdomain (see Next actions). Note: `wren-creator/books` on GitHub was already taken by an older private repo of manuscript drafts/cover art, that got renamed to `wren-creator/book-manuscripts` to free up the name for this repo

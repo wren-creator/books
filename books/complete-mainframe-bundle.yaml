@@ -1,0 +1,8 @@
+title: "The Complete Mainframe Series"
+summary: "Every mainframe book in the whole training project, in one bundle: the 100 series, the 200 series, the 400 series, plus WebTerm/3270 and TN3270 Uncovered, seventeen books for one price. The 100 series builds the foundation across all four platforms, z/OS, z/VM, z/TPF, and IBM i, on a real mock LPAR fleet with real TN3270E and TN5250 protocol. The 200 series is one incident, told across five books, each handing you a real symptom and the same Triage, Isolate, Remediate loop a real on-call shift runs, until the capstone book correlates three quiet threads that were running the whole time. The 400 series is Adversarial Depth, recon through real privilege escalation, lateral movement, and a defender's full accounting of what the first four books in that series actually added up to. WebTerm/3270 covers the browser-based terminal and security toolkit all three series are built on, and TN3270 Uncovered goes underneath all of it, a byte-by-byte walkthrough of the protocol itself. Every command, every screen, and every system message across all seventeen books was run against the real, live mock fleet, more than once, before any of them went to print."
+price: "$35.99"
+category: "Bundles"
+added: "2026-12-08"
+formats: [EPUB]
+gumroad_url: "https://britley.gumroad.com/l/aeause"
+cover: "complete-mainframe-bundle.jpg"
