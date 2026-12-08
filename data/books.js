@@ -297,7 +297,7 @@ const BOOKS = [
     added: "2026-12-08",
     formats: ["EPUB"],
     gumroadUrl: "https://britley.gumroad.com/l/ywfrhp",
-    cover: "assets/books/mainframe-401.jpg",
+    cover: "assets/books/400-series-bundle.jpg",
   },
   {
     title: "The Complete Mainframe Series",
